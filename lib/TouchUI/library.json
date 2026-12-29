@@ -1,0 +1,8 @@
+{
+  "name": "TouchUI",
+  "version": "1.0.0",
+  "description": "Lightweight incremental UI components for Arduino Adafruit GFX displays",
+  "frameworks": ["arduino"],
+  "platforms": "*",
+  "dependencies": {"adafruit/Adafruit GFX Library": "*"}
+}
